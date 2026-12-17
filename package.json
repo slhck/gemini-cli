@@ -84,5 +84,8 @@
   },
   "dependencies": {
     "@google/gemini-cli": "^0.1.1"
+  },
+  "overrides": {
+    "vite": "6.4.6"
   }
 }
